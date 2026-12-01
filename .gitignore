@@ -1,0 +1,11 @@
+.env
+.env.*
+compose.override.yaml
+!.env.example
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+*.log
+.idea/
+.vscode/

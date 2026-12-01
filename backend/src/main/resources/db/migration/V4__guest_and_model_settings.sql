@@ -1,0 +1,10 @@
+ALTER TABLE users MODIFY password_hash VARCHAR(100) NULL;
+
+CREATE TABLE llm_settings (
+    id TINYINT NOT NULL PRIMARY KEY,
+    chat_model VARCHAR(128) NOT NULL,
+    encrypted_api_key VARBINARY(768),
+    updated_at TIMESTAMP(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6)
+        ON UPDATE CURRENT_TIMESTAMP(6),
+    CONSTRAINT chk_llm_singleton CHECK (id = 1)
+) DEFAULT CHARACTER SET utf8mb4;

@@ -1,0 +1,71 @@
+name: wxilink-assistant
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: wxassistant
+      MYSQL_USER: wxassistant
+      MYSQL_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD in .env}"
+      MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}"
+      TZ: UTC
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysql --protocol=TCP -h 127.0.0.1 -u \"$$MYSQL_USER\" --password=\"$$MYSQL_PASSWORD\" \"$$MYSQL_DATABASE\" -e 'SELECT 1' >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+
+  redis:
+    image: redis:8.4.8-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "test \"$$(redis-cli ping)\" = PONG && ! redis-cli FT._LIST | grep -q 'ERR'"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DB_URL: "jdbc:mysql://mysql:3306/wxassistant?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true&allowPublicKeyRetrieval=true&sslMode=DISABLED"
+      DB_USER: wxassistant
+      DB_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD in .env}"
+      REDIS_URL: redis://redis:6379
+      TRAIN_MCP_URL: "${TRAIN_MCP_URL:-http://host.docker.internal:8000/mcp}"
+      ADMIN_USERNAME: "${ADMIN_USERNAME:-admin}"
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}"
+      COOKIE_SECURE: "${COOKIE_SECURE:-false}"
+      DASHSCOPE_API_KEY: "${DASHSCOPE_API_KEY:-}"
+      DASH_SCOPE_MODEL: "${DASH_SCOPE_MODEL:-qwen-plus}"
+      LLM_CONFIG_KEY: "${LLM_CONFIG_KEY:-}"
+      DASHSCOPE_BASE_URL: "${DASHSCOPE_BASE_URL:-https://dashscope.aliyuncs.com/compatible-mode/v1}"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_ADMIN_PORT: "${ADMIN_PORT:-8091}"
+    restart: unless-stopped
+    ports:
+      - "${WEB_HOST:-127.0.0.1}:${WEB_PORT:-8090}:8080"
+      - "127.0.0.1:${ADMIN_PORT:-8091}:8081"
+    depends_on:
+      backend:
+        condition: service_started
+        restart: true
+
+volumes:
+  mysql-data:
+  redis-data:

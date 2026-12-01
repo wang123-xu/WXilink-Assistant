@@ -1,0 +1,604 @@
+[
+  {
+    "slug": "beijing",
+    "name": "北京",
+    "landmark": "北京天坛",
+    "summary": "从北京中轴线读懂古都格局，在天坛看明清祭祀建筑，再到琉璃厂和老字号体会京味。",
+    "sections": [
+      {
+        "topic": "文化历史",
+        "items": [
+          {
+            "title": "北京中轴线与古都格局",
+            "text": "北京中轴线由北面的钟鼓楼延伸至南端的永定门，串起景山、故宫和正阳门等地。2024年列入世界遗产名录的15个遗产构成要素，还包括分处轴线东西两侧的天坛和先农坛。",
+            "sourceTitle": "北京市文物局｜“北京中轴线”申遗成功",
+            "sourceUrl": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1730010/543377848/index.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "著名景点",
+        "items": [
+          {
+            "title": "天坛公园的南北两坛",
+            "text": "天坛始建于明永乐十八年（1420年），供明清皇帝祭天、祈谷。北部祈谷坛的主体是祈年殿，南部圜丘坛的主体是圜丘，两片建筑之间以丹陛桥相连，沿桥步行可以看清园内南北布局。",
+            "sourceTitle": "北京市园林绿化局｜天坛公园",
+            "sourceUrl": "https://yllhj.beijing.gov.cn/ggfw/bjsggml/lsmy/lsmy2/202206/t20220620_2746558.shtml",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "紫禁城的外朝与内廷",
+            "text": "紫禁城的主要宫殿顺南北轴线展开。太和殿、中和殿和保和殿组成外朝的主要殿宇，越过乾清门后是内廷，从前后院落的转换可以辨认宫城布局。",
+            "sourceTitle": "故宫博物院｜紫禁城的总平面布局",
+            "sourceUrl": "https://www.dpm.org.cn/building/talk/223526.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "特色美食",
+        "items": [
+          {
+            "title": "北京烤鸭与挂炉技艺",
+            "text": "北京烤鸭有挂炉和焖炉等做法。全聚德的挂炉技艺以果木为燃料，用明火烤悬挂的鸭坯，成鸭突出酥香的鸭皮和鲜嫩的鸭肉。",
+            "sourceTitle": "中国非物质文化遗产网｜全聚德挂炉烤鸭技艺",
+            "sourceUrl": "https://www.ihchina.cn/project_details/14657",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "老北京涮羊肉",
+            "text": "老北京涮羊肉常用铜火锅，把切好的羊肉片放进锅中涮食。东来顺的传统技艺还包括处理羊肉、配蘸料和制作糖蒜，既讲究刀工，也讲究锅底和佐料的搭配。",
+            "sourceTitle": "中国非物质文化遗产网｜东来顺涮羊肉制作技艺",
+            "sourceUrl": "https://www.ihchina.cn/project_details/14658/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "文化习俗",
+        "items": [
+          {
+            "title": "春节逛厂甸庙会",
+            "text": "北京厂甸庙会由祭祀集会发展出庙市与书市，后来成为春节民俗活动。琉璃厂东街是老厂甸庙会的重要地段，逛庙会也是认识宣南文化和老北京书市传统的一种方式。",
+            "sourceTitle": "中国非物质文化遗产网｜厂甸庙会",
+            "sourceUrl": "https://www.ihchina.cn/project_details/15000/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "游玩注意事项",
+        "items": [
+          {
+            "title": "天坛门票和园内景点",
+            "text": "想进祈年殿、回音壁和圜丘，购票时先看票种是否覆盖园内景点。出发前可通过畅游公园或天坛官方服务平台分别核对园门及园内景点的停止入场时间。",
+            "sourceTitle": "北京市公园管理中心｜天坛公园联票及入场问答",
+            "sourceUrl": "https://english.beijing.gov.cn/12345hotline/faqs/all/202611/t20261125_4957922.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "故宫预约和证件",
+            "text": "故宫博物院采用实名预约及检票，购票时可从博物院官方入口选择参观日期，并准备预约所用的有效证件。游览时按现场指引通行，避免攀爬古建或触碰展品。",
+            "sourceTitle": "故宫博物院｜故宫博物院参观须知",
+            "sourceUrl": "https://www.dpm.org.cn/singles_detail/259831.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shanghai",
+    "name": "上海",
+    "landmark": "上海东方明珠",
+    "summary": "黄浦江两岸能同时看到外滩历史建筑和陆家嘴天际线，石库门、本帮家常菜和豫园灯彩记录着城市的日常生活。",
+    "sections": [
+      {
+        "topic": "文化历史",
+        "items": [
+          {
+            "title": "外滩与上海开埠",
+            "text": "上海19世纪40年代开埠后，外滩一带逐渐聚集了外国银行和商行。今天沿黄浦江看外滩立面，可以从原有金融商用建筑认识近代上海的城市发展。",
+            "sourceTitle": "上海市民政局｜外滩二十二幢“万国”建筑",
+            "sourceUrl": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_9104.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "新天地石库门街区",
+            "text": "上海新天地于2001年建成，街区修缮保留了石库门的标志性外观，并将原有建筑空间用于餐饮、文化和休闲活动。步行穿过里弄，可以观察历史风貌如何融入当代街区。",
+            "sourceTitle": "上海市人民政府｜上海新天地石库门街区",
+            "sourceUrl": "https://english.shanghai.gov.cn/en-HeritageZones/20240104/292e9fb43eec407783af83e547e61281.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "著名景点",
+        "items": [
+          {
+            "title": "陆家嘴东方明珠塔",
+            "text": "上海东方明珠广播电视塔位于浦东陆家嘴的黄浦江边，高468米。塔内设有环形观景空间，从较低球体的室外观光廊可同时看见对岸外滩的建筑和陆家嘴的高楼。",
+            "sourceTitle": "上海市人民政府｜东方明珠塔",
+            "sourceUrl": "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/19a5f5184eca45728fd57a4d4c8efc61.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "上海老城厢豫园",
+            "text": "豫园是上海老城厢里的明代园林。参观时可以把山石、池水与亭阁连起来看，体会江南园林在有限空间里组织层次的做法。",
+            "sourceTitle": "上海市人民政府｜上海豫园",
+            "sourceUrl": "https://www.shanghai.gov.cn/citywalk/20260625/3a8ac74e088f4d468d9c3434b0b43d94.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "特色美食",
+        "items": [
+          {
+            "title": "嘉定南翔小笼包",
+            "text": "南翔小笼包得名于今天嘉定区的南翔镇，以薄皮包住猪肉馅和汤汁。馅中的肉冻蒸热后融化，吃的时候可以先咬开小口，让热汤稍稍散热。",
+            "sourceTitle": "上海市人民政府｜南翔小笼包的来历及风味",
+            "sourceUrl": "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "本帮红烧肉",
+            "text": "上海风味红烧肉以五花肉为主，用老抽上色、冰糖调甜，慢烧入味后再收汁。酱香与甜味相互平衡，是从上海家庭餐桌走进餐馆的本帮菜。",
+            "sourceTitle": "上海市人民政府｜上海风味红烧肉",
+            "sourceUrl": "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260509/3cb184e834064f4cbb1af26cfc34dc1e.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "文化习俗",
+        "items": [
+          {
+            "title": "豫园的春节灯彩",
+            "text": "春节到元宵前后，游人会在上海老城厢的豫园一带看灯。豫园灯会于2011年列入国家级非物质文化遗产，灯组常用不同主题讲传统故事，具体灯区和日期可查对应届次公告。",
+            "sourceTitle": "上海市人民政府｜历届豫园灯会回顾",
+            "sourceUrl": "https://english.shanghai.gov.cn/en-CityCelebrations/20260128/d85c51a37dc8454bb0895c8567464277.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "游玩注意事项",
+        "items": [
+          {
+            "title": "上海博物馆先确认想去的馆区",
+            "text": "上海博物馆人民广场馆和东馆发布各自的展览及入馆安排。先按展名核对馆区，再通过上博官方参观公告查询购票和预约，东馆的互动展区也可能有独立的专项预约。",
+            "sourceTitle": "上海博物馆｜参观公告",
+            "sourceUrl": "https://reservation.shanghaimuseum.net/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nanjing",
+    "name": "南京",
+    "landmark": "南京中华门",
+    "summary": "明代城门、秦淮河和钟山纪念建筑呈现了南京不同历史时期的面貌，金陵鸭味与秦淮灯会至今仍是地方文化的一部分。",
+    "sections": [
+      {
+        "topic": "文化历史",
+        "items": [
+          {
+            "title": "聚宝门曾是明代都城正南门",
+            "text": "中华门原名聚宝门，是明代南京都城的十三座城门之一。它位于老城南部，城门前后分布着内外秦淮河，原名与城南聚宝山有关。",
+            "sourceTitle": "南京城墙保护管理中心｜南京城墙中华门",
+            "sourceUrl": "https://wlj.nanjing.gov.cn/ztzl/mcq/gzqk/202302/t20230228_3838766.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "著名景点",
+        "items": [
+          {
+            "title": "中华门瓮城与藏兵洞",
+            "text": "参观中华门，可以沿城门通道观察主城台和内侧三道瓮城，再辨认两侧马道及藏兵洞。城台和马道下共设27个藏兵洞，整座瓮城从上方看近似一个“目”字。",
+            "sourceTitle": "南京城墙保护管理中心｜南京城墙中华门",
+            "sourceUrl": "https://wlj.nanjing.gov.cn/ztzl/mcq/gzqk/202302/t20230228_3838766.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "夫子庙与秦淮风光带",
+            "text": "夫子庙大成殿、南京中国科举博物馆和瞻园都在夫子庙—秦淮风光带，中华门瓮城和门东历史文化街区也在这一带。想先了解南京的儒学和科举文化，可以从大成殿和科举博物馆走起。",
+            "sourceTitle": "南京市人民政府｜南京5A级景区主要景点",
+            "sourceUrl": "https://www.nanjing.gov.cn/hdjl/hygq/202208/t20220829_3684096.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "钟山中山陵",
+            "text": "中山陵位于钟山南麓，是孙中山的陵墓，主体建筑于1929年竣工。附近还有音乐台、流徽榭和藏经楼等纪念性建筑，可以结合主陵区了解钟山的近代建筑。",
+            "sourceTitle": "南京市中山陵园管理局｜钟山景点与博物馆介绍",
+            "sourceUrl": "https://zschina.nanjing.gov.cn/ForeignLanguages/202609/t20260904_5905433.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "特色美食",
+        "items": [
+          {
+            "title": "盐水鸭和桂花鸭",
+            "text": "南京盐水鸭皮色浅、肉质嫩，传统上讲究当天斩件食用。中秋前后正逢桂花开放，这一时节的盐水鸭也被称作“桂花鸭”。",
+            "sourceTitle": "南京市地方志工作办公室｜金陵味道，从一只鸭子说起",
+            "sourceUrl": "https://dfz.nanjing.gov.cn/gzdt/202605/t20260507_5835258.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "鸭血粉丝汤",
+            "text": "鸭血和粉丝是这道金陵小吃的主角，常与鸭杂一起入汤。南京地方志资料记录了多种关于它来历的说法，同时提到民国时已有把鸭血汤列入南京小吃的顺口溜。",
+            "sourceTitle": "南京市地方志工作办公室｜探源金陵“鸭血粉丝汤”",
+            "sourceUrl": "https://dfz.nanjing.gov.cn/gzdt/202506/t20250611_5583425.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "文化习俗",
+        "items": [
+          {
+            "title": "秦淮灯会的元宵习俗",
+            "text": "秦淮灯会延续了南京元宵赏灯的传统，在夫子庙及秦淮河一带尤其有代表性。看灯、制作花灯和到灯市挑灯，把节令活动和当地灯彩手艺联系在一起。",
+            "sourceTitle": "中国非物质文化遗产网｜秦淮灯会",
+            "sourceUrl": "https://www.ihchina.cn/ccr_detail/15014/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "游玩注意事项",
+        "items": [
+          {
+            "title": "中山陵安排线上预约",
+            "text": "将中山陵列入行程时，可按中山陵园管理局的游览指南，通过景区官方渠道提前安排参观。钟山包含中山陵、明孝陵、灵谷等多个景点，规划顺序时要逐项核对开放和票务安排。",
+            "sourceTitle": "南京市中山陵园管理局｜钟山风景名胜区游览指南",
+            "sourceUrl": "https://zschina.nanjing.gov.cn/zszx/dtxx/202506/t20250626_5593899.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "chengdu",
+    "name": "成都",
+    "landmark": "成都安顺廊桥",
+    "summary": "从武侯祠看蜀汉历史，沿锦江看安顺廊桥，再用盖碗茶和成都小吃体验街巷生活。",
+    "sections": [
+      {
+        "topic": "文化历史",
+        "items": [
+          {
+            "title": "武侯祠的蜀汉君臣合祀",
+            "text": "成都武侯祠建筑群由刘备陵寝惠陵一带发展而来。明代形成合祀刘备与诸葛亮的格局，今天可在汉昭烈庙、诸葛亮殿和惠陵等处了解这段沿革。",
+            "sourceTitle": "成都武侯祠博物馆｜武侯祠简介",
+            "sourceUrl": "https://www.wuhouci.net.cn/about",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "著名景点",
+        "items": [
+          {
+            "title": "锦江安顺廊桥",
+            "text": "安顺廊桥横过成都府河与南河交汇的河段，现有桥梁使用明清风格，带有回廊和飞檐。沿锦江散步时可以从河岸看桥身，走上桥则能近看青石栏杆上的梅、兰、竹、菊雕饰。",
+            "sourceTitle": "成都市市政工程设计研究院｜成都·安顺廊桥",
+            "sourceUrl": "https://www.cdmedi.com/contents/36/471.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "特色美食",
+        "items": [
+          {
+            "title": "陈麻婆豆腐的成都来历",
+            "text": "商务部老字号资料把陈麻婆豆腐的来历追溯到清同治年间成都北门万福桥旁的小饭铺。豆腐入口热烫，麻辣味鲜明，清末已被《成都通览》录入成都著名食品。",
+            "sourceTitle": "商务部老字号数字博物馆｜陈麻婆",
+            "sourceUrl": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/f7ab3a6e7ea0426d8fd104fc7c93df79",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "钟水饺",
+            "text": "钟水饺是成都的传统小吃，红油水饺鲜香微辣，入口咸中带甜。老字号资料还记载了清汤水饺，两种吃法的调味和口感各有特点。",
+            "sourceTitle": "商务部老字号数字博物馆｜钟水饺",
+            "sourceUrl": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/8cf137a439d24c3a8ed22112e6243665",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "文化习俗",
+        "items": [
+          {
+            "title": "成都老茶馆和盖碗茶",
+            "text": "成都茶馆常用由茶盖、茶碗与茶托组成的盖碗。成都市档案馆保存的茶馆档案也记录了它们的社会功能，喝茶之余，人们会在这里交流消息、议事和谈生意。",
+            "sourceTitle": "国家档案局｜成都老茶馆档案申报材料",
+            "sourceUrl": "https://www.saac.gov.cn/mowcn/cn/c100513/202405/c2dbe07bf13f4881a318f85771d5a576/files/a0706880eebc4b119958624fa3a31ff0.pdf",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "都江堰清明放水节",
+            "text": "都江堰清明放水节与水利工程的年度维修、春耕和纪念李冰有关。传统仪式在渠首通过砍断截流设施的竹索，让水流进入维修后的内江。",
+            "sourceTitle": "中国非物质文化遗产网｜都江堰放水节",
+            "sourceUrl": "https://www.ihchina.cn/project_details/14973/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "游玩注意事项",
+        "items": [
+          {
+            "title": "大熊猫基地入园按预约时段",
+            "text": "到成都大熊猫繁育研究基地前，可查基地官方票务页面，确认预约时段、证件核验和适用的免预约条件。通过官方公布的渠道订票，按所选时段入园。",
+            "sourceTitle": "成都大熊猫繁育研究基地｜票务信息",
+            "sourceUrl": "https://www.panda.org.cn/yd/service/ticket/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "wuhan",
+    "name": "武汉",
+    "landmark": "武汉黄鹤楼",
+    "summary": "登蛇山看黄鹤楼和长江，在东湖沿水漫步，再用一餐热干面或三鲜豆皮体验武汉的过早。",
+    "sections": [
+      {
+        "topic": "文化历史",
+        "items": [
+          {
+            "title": "武汉长江大桥通车",
+            "text": "武汉长江大桥在武昌蛇山与汉阳龟山之间跨过长江，1957年10月建成通车。它采用双层钢桁结构，建成后成为连接中国南北的重要通道。",
+            "sourceTitle": "湖北省文化和旅游厅｜巍然屹立的武汉长江大桥",
+            "sourceUrl": "https://wlt.hubei.gov.cn/bmdt/ztzl/zshb/201912/t20191226_1799521.shtml",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "著名景点",
+        "items": [
+          {
+            "title": "蛇山黄鹤楼",
+            "text": "现今登临的黄鹤楼位于武昌蛇山，重建后的公园于1985年开放。景区与汉阳龟山隔江相望，登楼或在园内看江，可以把长江大桥和龟蛇两山放在同一视野中。",
+            "sourceTitle": "武汉市园林和林业局｜武汉市黄鹤楼公园管理处",
+            "sourceUrl": "https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "东湖磨山与湖岸步行",
+            "text": "武汉东湖范围较大，适合先选一个片区再走，比如把磨山的楚城墙、楚才园和离骚碑串成一段。东湖官方漫游地图标注了各区的观景点和服务点，方便根据步行距离取舍。",
+            "sourceTitle": "武汉东湖生态旅游风景区管委会｜东湖最新漫游地图",
+            "sourceUrl": "https://www.whdonghu.gov.cn/ztzl_6323/wlzl/202601/t20260122_2716447.shtml",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "特色美食",
+        "items": [
+          {
+            "title": "武汉热干面",
+            "text": "武汉热干面常把黄而油润的面条拌上芝麻酱，加入萝卜干或酸豆角增加爽脆口感。端上桌后趁热拌匀，面条会裹上芝麻酱。",
+            "sourceTitle": "武汉市人民政府｜武汉热干面 一碗烟火气 几多江湖情",
+            "sourceUrl": "https://www.wuhan.gov.cn/sy/kwh/202212/t20221207_2111754.shtml",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "三鲜豆皮",
+            "text": "三鲜豆皮是武汉过早常见的主食，豆皮裹着糯米和馅料。常见馅料有鲜肉、蛋、鲜菇或鲜笋一类食材，外层与内馅口感各有层次。",
+            "sourceTitle": "武汉市人民政府｜武汉过早文化",
+            "sourceUrl": "https://www.wuhan.gov.cn/ztzl/25zt/whgzwh/index.shtml",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "文化习俗",
+        "items": [
+          {
+            "title": "武汉人把吃早餐叫过早",
+            "text": "武汉话里吃早餐叫“过早”，这项街巷饮食习惯与城市的码头生活有关。走进早上的小吃店，除了热干面，也常能看到面窝、汤包和糊米酒等搭配。",
+            "sourceTitle": "武汉市人民政府｜武汉过早文化",
+            "sourceUrl": "https://www.wuhan.gov.cn/ztzl/25zt/whgzwh/index.shtml",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "武汉汉剧与本地曲调",
+            "text": "汉剧旧称楚调、汉调，清代逐步形成并成熟。它是武汉有代表性的传统戏曲，也曾影响京剧的形成，可通过戏曲演出或非遗资料认识它的声腔。",
+            "sourceTitle": "中国非物质文化遗产网｜汉剧",
+            "sourceUrl": "https://www.ihchina.cn/project_details/13213/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "游玩注意事项",
+        "items": [
+          {
+            "title": "湖北省博物馆预约和演出",
+            "text": "湖北省博物馆公布了分时预约和进馆核验要求。希望同时看编钟乐舞演出时，要另查演出的售票和场次公告，再把进馆参观与观看演出的时间排在一起。",
+            "sourceTitle": "湖北省博物馆｜预约须知",
+            "sourceUrl": "https://hbww.org.cn/yyxz/p/9085.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tianjin",
+    "name": "天津",
+    "landmark": "天津之眼",
+    "summary": "沿海河看天津之眼和桥梁，到五大道走读近代建筑，用煎饼馃子、相声和杨柳青年画认识津门生活。",
+    "sections": [
+      {
+        "topic": "文化历史",
+        "items": [
+          {
+            "title": "五大道的近代花园洋房",
+            "text": "天津五大道位于和平区，街区集中保存了20世纪二三十年代建成的一批花园式洋房，也留有不少近代人物旧居。沿街步行能从不同立面和庭院布局观察当时的居住建筑。",
+            "sourceTitle": "天津市文化和旅游局｜天津五大道文化旅游区",
+            "sourceUrl": "https://www.tj.gov.cn/sq/yztj/jqjs/202005/t20200520_2467972.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "著名景点",
+        "items": [
+          {
+            "title": "永乐桥上的天津之眼",
+            "text": "天津之眼是一座建在海河永乐桥上的观光摩天轮，轮体与跨河桥梁形成天津标志性的景观。可以在河岸看轮体和桥面全景，也可以乘摩天轮从高处看海河两岸。",
+            "sourceTitle": "天津政务网｜桥见天津，越夜越美",
+            "sourceUrl": "https://www.tj.gov.cn/sy/tjxw/202508/t20250829_7121595.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "特色美食",
+        "items": [
+          {
+            "title": "天津煎饼馃子",
+            "text": "天津煎饼馃子用以绿豆为主料的面浆摊成薄饼，可加鸡蛋，再裹油条状的馃子或薄脆的馃箅儿。面酱和葱末是常见调味。",
+            "sourceTitle": "全国团体标准信息平台｜天津煎饼馃子团体标准",
+            "sourceUrl": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsNjg5MTc%28eq%29",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "桂发祥十八街麻花",
+            "text": "十八街麻花的名称来自天津东楼十八街。传统做法把夹有桂花等配料的酥馅与面条一起手工搓制，再炸出香甜酥脆的口感。",
+            "sourceTitle": "中国非物质文化遗产网｜桂发祥十八街麻花制作技艺",
+            "sourceUrl": "https://www.ihchina.cn/project_details/14646.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "文化习俗",
+        "items": [
+          {
+            "title": "杨柳青木版年画",
+            "text": "杨柳青年画发源于天津杨柳青镇，将木版刻印与手工彩绘结合。画面多寄寓吉祥，适合从题材和上色细节认识天津的岁时民俗。",
+            "sourceTitle": "中国非物质文化遗产网｜杨柳青木版年画",
+            "sourceUrl": "https://www.ihchina.cn/project_details/13899.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "津门听相声",
+            "text": "相声在清代中叶后逐渐形成并流行，京津一带尤为活跃。听天津相声时，可以留意表演者怎样用对话、模仿和包袱把日常话题说出喜剧效果。",
+            "sourceTitle": "中国非物质文化遗产网｜相声",
+            "sourceUrl": "https://www.ihchina.cn/project_details/13671/",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "游玩注意事项",
+        "items": [
+          {
+            "title": "五大道活动期间的出行",
+            "text": "到天津五大道参加海棠花节等大型活动时，可以先查当届游玩攻略和交通安排。和平交管部门建议活动期间优先乘地铁或公交、错峰出行，遇临时管控按现场指引通行。",
+            "sourceTitle": "天津市政府新闻办｜第四届五大道海棠花节新闻发布会",
+            "sourceUrl": "https://www.tj.gov.cn/sy/xwfbh/xwfbh_210907/202604/t20260407_7276789.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shenzhen",
+    "name": "深圳",
+    "landmark": "深圳平安金融中心",
+    "summary": "在福田云端看城市天际线，到大鹏所城了解沿海历史，光明乳鸽、沙井蚝和下沙盆菜则各有地方来历。",
+    "sections": [
+      {
+        "topic": "文化历史",
+        "items": [
+          {
+            "title": "大鹏所城与鹏城别名",
+            "text": "深圳大鹏新区的大鹏所城原名大鹏守御千户所城，始建于1394年，留有明代海防城址及清代将军府第。深圳别称“鹏城”与大鹏所城的历史有关。",
+            "sourceTitle": "深圳市人民政府｜深圳为什么被称为“鹏城”？",
+            "sourceUrl": "https://www.sz.gov.cn/szstory/202212/content/post_10330794.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "深圳经济特区的设立",
+            "text": "深圳于1980年成为中国首批经济特区之一，承担探索对外开放的任务。国贸大厦等城市遗存记录了早期建设，可以用来理解深圳从设立特区到快速发展的一段历史。",
+            "sourceTitle": "深圳市人民政府｜古老遗产在年轻城市重生",
+            "sourceUrl": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12298658.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "著名景点",
+        "items": [
+          {
+            "title": "福田平安金融中心云际观光层",
+            "text": "深圳平安金融中心坐落于福田，Free Sky云际观光层设在116层，观景空间可以环视不同方向的城市景观。可以先在街区仰看塔身，再到高处俯看福田中央商务区的楼群。",
+            "sourceTitle": "深圳市规划和自然资源局｜深圳市地名志（下）",
+            "sourceUrl": "https://pnr.sz.gov.cn/attachment/1/1285/1285348/10537364.pdf",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "特色美食",
+        "items": [
+          {
+            "title": "光明乳鸽与光明三宝",
+            "text": "在深圳光明区，乳鸽和甜玉米、牛初乳常被合称为“光明三宝”。想尝一桌在地口味，可以在当地将三样搭配点选。",
+            "sourceTitle": "深圳市光明区人民政府｜南粤光明乳鸽",
+            "sourceUrl": "https://www.szgm.gov.cn/zjgm/lsgm_118488/cygm_118492/czgm/content/post_8760832.html",
+            "verifiedAt": "2026-12-01"
+          },
+          {
+            "title": "宝安沙井蚝",
+            "text": "沙井蚝是深圳宝安的土特产。深圳市档案馆将当地养蚝史追溯至宋代，养殖、收获和开蚝积累下来的知识，还形成了世代传承的蚝民生产习俗。",
+            "sourceTitle": "深圳市档案馆｜探寻“沙井蚝”的历史",
+            "sourceUrl": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933381.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "文化习俗",
+        "items": [
+          {
+            "title": "福田下沙大盆菜宴",
+            "text": "下沙大盆菜宴是深圳湾一带的饮食习俗，传统上常在元宵节前后于福田下沙祠堂外聚餐。萝卜等食材负责铺底，分别烹好的各样菜料再逐层放入大木盆，开宴常伴随舞龙舞狮。",
+            "sourceTitle": "深圳市人民政府｜下沙大盆菜宴习俗",
+            "sourceUrl": "https://www.sz.gov.cn/cn/zjsz/szfy/intangible_items/gdsj/content/post_8055657.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "topic": "游玩注意事项",
+        "items": [
+          {
+            "title": "西涌天文台的预约和天气",
+            "text": "计划去大鹏西涌的深圳市天文台时，先查气象局的分时预约和天气通知。台风、暴雨或雷电等预警可能导致天文台即时关闭，游览需要爬坡，应沿规定路线通行。",
+            "sourceTitle": "深圳市气象局｜深圳市天文台预约须知",
+            "sourceUrl": "https://weather.sz.gov.cn/mobile/qixiangfuwu/tianwenfuwu/yuyuexuzhi/index.html",
+            "verifiedAt": "2026-12-01"
+          }
+        ]
+      }
+    ]
+  }
+]
